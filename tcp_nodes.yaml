@@ -1,7 +1,7 @@
 
 nodes:
     - host: cn-bj-unicom-tcp.istat.online
-      port: 443
+      port: 80
       geo: China, 北京 北京市
       isp: UNICOM
       usage:
@@ -31,7 +31,7 @@ nodes:
       usage:
         - tcp
     - host: cn-fj-telecom-tcp.istat.online
-      port: 443
+      port: 80
       geo: China, 福建省 泉州市
       isp: TELECOM
       usage:
