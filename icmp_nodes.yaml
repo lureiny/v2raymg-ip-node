@@ -35,11 +35,6 @@ nodes:
       isp: MOBILE
       usage:
         - icmp
-    - host: cn-cq-telecom-icmp.istat.online
-      geo: China, 重庆 重庆市
-      isp: TELECOM
-      usage:
-        - icmp
     - host: cn-cq-unicom-icmp.istat.online
       geo: China, 重庆 重庆市
       isp: UNICOM
@@ -243,6 +238,11 @@ nodes:
     - host: cn-sc-mobile-icmp.istat.online
       geo: China, 四川省 成都市
       isp: MOBILE
+      usage:
+        - icmp
+    - host: cn-sc-telecom-icmp.istat.online
+      geo: China, 四川省 成都市
+      isp: TELECOM
       usage:
         - icmp
     - host: cn-sc-unicom-icmp.istat.online
