@@ -7,7 +7,7 @@ nodes:
       usage:
         - tcp
     - host: cn-cq-mobile-tcp.istat.online
-      port: 443
+      port: 80
       geo: China, 重庆 重庆市
       isp: MOBILE
       usage:
@@ -25,7 +25,7 @@ nodes:
       usage:
         - tcp
     - host: cn-fj-mobile-tcp.istat.online
-      port: 443
+      port: 80
       geo: China, 福建省 福州市
       isp: MOBILE
       usage:
@@ -163,13 +163,13 @@ nodes:
       usage:
         - tcp
     - host: cn-sc-mobile-tcp.istat.online
-      port: 443
+      port: 80
       geo: China, 四川省 甘孜
       isp: MOBILE
       usage:
         - tcp
     - host: cn-sd-mobile-tcp.istat.online
-      port: 443
+      port: 80
       geo: China, 山东省 济南市
       isp: MOBILE
       usage:
@@ -205,7 +205,7 @@ nodes:
       usage:
         - tcp
     - host: cn-sx-mobile-tcp.istat.online
-      port: 443
+      port: 80
       geo: China, 山西省 太原市
       isp: MOBILE
       usage:
