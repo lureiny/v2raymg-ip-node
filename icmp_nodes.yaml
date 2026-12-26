@@ -331,7 +331,7 @@ nodes:
       usage:
         - icmp
     - host: cn-zj-mobile-icmp.istat.online
-      geo: China, 浙江省 杭州市
+      geo: China, 浙江省 舟山市
       isp: MOBILE
       usage:
         - icmp
