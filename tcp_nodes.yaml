@@ -205,7 +205,7 @@ nodes:
       usage:
         - tcp
     - host: cn-sx-mobile-tcp.istat.online
-      port: 443
+      port: 80
       geo: China, 山西省 太原市
       isp: MOBILE
       usage:
